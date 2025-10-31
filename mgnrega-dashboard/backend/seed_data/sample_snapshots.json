@@ -1,0 +1,4 @@
+[
+  {"district_code":"2701","month":"2025-09","metrics":{"summary":{"workdays":12345,"households":4567},"total_workdays":12345}},
+  {"district_code":"2702","month":"2025-09","metrics":{"summary":{"workdays":8543,"households":3012},"total_workdays":8543}}
+]
